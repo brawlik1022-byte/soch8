@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f7fb"><meta name="description" content="Подготовка к СОЧ за вторую четверть, 8 класс: алгебра, геометрия, физика."><title>СОЧ • 8 класс — подготовка</title><style>
+:root{--bg:#f5f6fa;--paper:#fff;--ink:#181b2c;--muted:#626676;--line:#e4e6ed;--purple:#6158d8;--deep:#24204b;--radius:18px;--shadow:0 7px 30px #2d315a08;font-family:Inter,Manrope,"Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:16px}*{box-sizing:border-box}body{margin:0;min-width:300px}button,input{font:inherit}button{cursor:pointer;color:inherit}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #7667f0;outline-offset:3px}button:disabled{cursor:default;opacity:.55}h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,3.6vw,3.1rem);line-height:1.08;letter-spacing:-.055em}h2{font-size:1.47rem;letter-spacing:-.035em}h3{font-size:1.1rem;letter-spacing:-.015em}p{line-height:1.65}.skip{position:fixed;left:16px;top:-60px;background:#fff;padding:14px;z-index:9}.skip:focus{top:16px}.layout{min-height:100vh;display:grid;grid-template-columns:270px minmax(0,1fr)}.sidebar{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;padding:28px 17px 20px;background:#fff;border-right:1px solid var(--line);overflow:auto}.brand{display:flex;align-items:center;gap:12px;margin:0 7px 40px;font-weight:800;letter-spacing:-.04em;line-height:1.2;font-size:1.05rem}.brand b{color:#a8a5c6}.brand small{display:block;font-size:12px;color:var(--muted);font-weight:500;letter-spacing:0;margin-top:5px}.brandmark{display:grid;place-items:center;flex:none;width:44px;height:44px;background:var(--deep);color:white;border-radius:14px;font-size:1.5rem;position:relative;overflow:hidden}.brandmark span{position:absolute;right:4px;bottom:1px;color:#b3adff;font-size:.9rem}.nav-label{color:#8a8c9c;font-size:12px;font-weight:700;letter-spacing:.08em;padding:0 13px;margin:0 0 9px}.bottom-label{margin-top:30px}.nav-btn{display:flex;gap:12px;align-items:center;text-align:left;width:100%;border:0;background:transparent;padding:12px 13px;border-radius:10px;font-size:15px;margin:3px 0;font-weight:620;transition:.2s}.nav-btn:hover{background:#f4f4fb}.nav-btn.active{background:#eceafa;color:#5143bd}.nav-icon{display:grid;place-items:center;width:25px;height:25px;flex:none;color:#6256c6;font-weight:800;font-size:1.18rem}.nav-btn .nav-count{margin-left:auto;color:#898b9c;font-size:12px;font-variant-numeric:tabular-nums}.side-progress{margin-top:auto;border:1px solid var(--line);padding:15px;border-radius:14px;background:#fafaff}.mini-heading{display:flex;justify-content:space-between;font-size:13px;font-weight:700}.mini-heading b{color:#5845c5}.progress{height:8px;background:#e7e6f0;overflow:hidden;border-radius:99px;margin:13px 0 7px}.progress>div{height:100%;background:var(--accent,var(--purple));border-radius:99px;transition:width .35s}.side-progress p{font-size:13px;margin-bottom:6px;color:var(--muted)}.side-progress small{font-size:12px;color:var(--muted)}.shell{min-width:0;display:flex;flex-direction:column}.topbar{padding:19px 5.0%;min-height:74px;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:center;justify-content:space-between;background:var(--bg)}#crumb{font-size:14px;color:var(--muted);font-weight:600}.menu{display:none;border:0;background:transparent;font-size:25px}.search-trigger{background:#fff;border:1px solid var(--line);border-radius:11px;padding:9px 14px;display:flex;align-items:center;gap:12px;color:var(--muted);font-size:14px}.mag{height:15px;width:15px;border:2px solid currentColor;border-radius:50%;display:inline-block;position:relative;flex:none}.mag:after{content:"";height:6px;width:2px;background:currentColor;position:absolute;right:-3px;bottom:-4px;transform:rotate(-45deg)}kbd{background:#f0f1f5;border:1px solid #e3e3ed;border-radius:5px;padding:2px 6px;font:12px inherit;white-space:nowrap}main{width:100%;max-width:1380px;margin:0 auto;padding:34px 5% 60px;flex:1;outline:none}.hero{position:relative;overflow:hidden;border-radius:24px;background:#29254f;color:white;padding:38px;display:grid;grid-template-columns:minmax(0,1fr) 30%;gap:18px;align-items:center;min-height:258px}.hero h1{max-width:650px}.hero p{max-width:570px;margin:16px 0 24px;color:#e2e0f2;font-size:1rem}.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:14px;color:#bdb9ee}.primary,.secondary,.ghost{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;padding:12px 18px;border-radius:10px;font-size:15px;min-height:44px;border:1px solid transparent}.primary{background:var(--purple);color:white}.primary:hover{filter:brightness(.95)}.hero .primary{background:#bdb5ff;color:#231c49}.secondary{background:#fff;color:var(--ink);border-color:var(--line)}.secondary:hover{background:#fafafe}.ghost{background:transparent;color:var(--muted)}.hero-art{align-self:stretch;display:flex;justify-content:center;align-items:center;min-width:0}.hero-sheet{width:190px;height:188px;position:relative;transform:rotate(-7deg);border-radius:18px;background:#f5f3fd;color:#29254f;box-shadow:14px 16px 0 #ffffff19;padding:19px;display:flex;flex-direction:column;gap:8px}.hero-sheet b{font-size:30px;letter-spacing:-.05em}.hero-sheet span{background:#e6e1ff;border-radius:8px;font-weight:700;padding:7px 9px;font-size:14px}.hero-sheet span:nth-child(3){background:#c8efe8;color:#146462}.hero-sheet span:nth-child(4){background:#ffdfc7;color:#8c481f}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:19px 0 34px}.stat{background:white;border:1px solid var(--line);border-radius:14px;padding:17px 19px;display:flex;justify-content:space-between;align-items:center;gap:8px}.stat b{font-size:1.55rem;color:var(--deep);letter-spacing:-.06em}.stat span{font-size:14px;color:var(--muted)}.section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:16px;gap:16px}.section-head p{font-size:14px;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.subject-card{color:var(--ink);text-align:left;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);display:flex;flex-direction:column;min-height:240px;transition:.2s}.subject-card:hover{border-color:var(--accent);transform:translateY(-3px)}.subject-symbol{width:53px;height:53px;background:var(--tint);color:var(--accent);display:grid;place-items:center;border-radius:15px;font-size:1.65rem;font-weight:750;margin-bottom:20px}.subject-card h3{font-size:1.24rem}.subject-card p{font-size:14px;color:var(--muted);margin:6px 0 18px}.subject-card .progress{margin-top:auto}.subject-card small{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}.home-bottom{margin-top:28px;display:grid;grid-template-columns:1.4fr 1fr;gap:15px}.panel{border:1px solid var(--line);background:var(--paper);border-radius:var(--radius);padding:23px;box-shadow:var(--shadow);min-width:0}.panel p{color:var(--muted)}.route-list{padding:0;margin:15px 0 0;list-style:none;display:grid;gap:12px}.route-list li{display:flex;gap:12px;align-items:center;font-size:15px}.dot{width:28px;height:28px;border-radius:9px;background:#eeecfb;color:var(--purple);font-weight:800;display:grid;place-items:center;flex:none}.page-heading{margin-bottom:25px;display:flex;align-items:center;gap:18px}.page-heading .subject-symbol{margin:0;width:65px;height:65px}.page-heading h1{font-size:clamp(2rem,3vw,2.65rem)}.page-heading p{color:var(--muted);margin-top:7px}.subject-intro{margin-bottom:18px;display:flex;align-items:center;justify-content:space-between;gap:18px}.subject-intro .progress{width:180px}.lesson-list{display:grid;gap:10px}.lesson-row{width:100%;text-align:left;display:grid;grid-template-columns:46px minmax(0,1fr) auto auto;align-items:center;gap:14px;padding:16px 20px;border:1px solid var(--line);background:#fff;border-radius:14px;transition:.2s}.lesson-row:hover{border-color:var(--accent);transform:translateY(-1px)}.lesson-num{width:40px;height:40px;background:var(--tint);color:var(--accent);border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:15px}.lesson-row strong{display:block;font-size:16px}.lesson-row span.desc{display:block;margin-top:4px;font-size:14px;color:var(--muted);line-height:1.35}.duration{font-size:13px;color:var(--muted);white-space:nowrap}.state-dot{font-size:13px;text-align:center;padding:5px 9px;border-radius:7px;background:#f0f1f5;color:#676a7d;white-space:nowrap}.state-dot.complete{background:#e2f5e8;color:#217d43}.lesson-top{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:18px}.back{color:var(--accent);font-weight:700;font-size:14px}.tag{padding:6px 10px;background:var(--tint);color:var(--accent);border-radius:7px;font-size:13px;font-weight:700}.lesson-header h1{max-width:900px;font-size:clamp(1.9rem,3.1vw,2.65rem)}.lesson-header p{margin-top:10px;color:var(--muted)}.lesson-header{margin:0 0 22px}.lesson-controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:0 0 22px}.toggle{display:flex;border:1px solid var(--line);border-radius:12px;padding:4px;background:white;gap:4px}.toggle button{border:0;background:transparent;border-radius:8px;padding:9px 13px;font-size:14px;font-weight:650;color:var(--muted)}.toggle button.active{background:var(--tint);color:var(--accent)}.lesson-content{display:grid;grid-template-columns:minmax(0,1fr) minmax(235px,.38fr);gap:18px;align-items:start}.content-stack{display:grid;gap:17px;min-width:0}.side-stack{display:grid;gap:15px;position:sticky;top:18px;min-width:0}.content-stack .panel{padding:25px}.content-stack p{color:var(--ink);line-height:1.75}.content-stack .panel h2,.side-stack h3{margin-bottom:16px}.theory p+p{margin-top:13px}.formula-list{display:flex;flex-direction:column;gap:9px}.formula{font-family:"Cambria Math","Segoe UI",system-ui,sans-serif;background:var(--tint);color:var(--accent);padding:13px 15px;border-radius:10px;font-weight:650;line-height:1.6;font-size:16px;overflow-wrap:anywhere}.alg-steps{counter-reset:steps;padding:0;margin:0;list-style:none;display:grid;gap:12px}.alg-steps li{counter-increment:steps;display:flex;align-items:flex-start;gap:12px;line-height:1.6}.alg-steps li:before{content:counter(steps);display:grid;place-items:center;width:27px;height:27px;border-radius:8px;background:var(--tint);color:var(--accent);font-weight:750;flex:none}.worked{border-top:4px solid var(--accent)}.problem{background:#f6f6fa;border-radius:12px;padding:15px;margin-bottom:15px;font-weight:650}.solution{display:grid;gap:9px}.solution p{padding:0 0 9px;border-bottom:1px solid var(--line)}.solution p:last-child{border-bottom:0;padding:9px 12px;background:#e9f7ed;border-radius:8px;color:#185f35}.mistake{background:#fff5e7;border:1px solid #f1ddbf}.mistake h3{color:#93521c}.mistake p{font-size:14px;color:#75491e;line-height:1.6}.source-label{font-size:13px;color:var(--muted)!important;line-height:1.6}.lesson-map a{display:block;font-size:14px;color:var(--muted);padding:7px 0}.lesson-map a:hover{color:var(--accent)}.diagram{margin-top:16px;padding:9px;border-radius:12px;background:#f7f8fc;border:1px solid #edeef4}.diagram canvas{display:block;width:100%;height:auto}.quiz-options{display:grid;gap:9px;margin-top:15px}.quiz-options button{background:#fff;border:1px solid var(--line);border-radius:10px;padding:13px 15px;text-align:left;display:flex;gap:10px;align-items:center;font-size:15px}.quiz-options button:hover{border-color:var(--accent)}.quiz-options button.correct{background:#e6f5eb;border-color:#72b98a;color:#1d703b}.quiz-options button.wrong{background:#fff0ee;border-color:#df9188;color:#a4382b}.quiz-options button .letter{width:25px;height:25px;border-radius:6px;background:#f0f1f6;display:grid;place-items:center;color:#777;font-size:13px;flex:none}.result{padding:12px 14px;margin-top:12px;border-radius:10px;font-size:14px;line-height:1.6;background:#edf0fa;color:#414a78}.practice details{border:1px solid var(--line);border-radius:11px;margin-top:12px;padding:15px}.practice summary{cursor:pointer;font-weight:650;line-height:1.5}.practice details p{margin-top:12px;color:var(--muted);font-size:15px;border-top:1px solid var(--line);padding-top:12px}.level{font-size:12px;text-transform:uppercase;font-weight:700;color:var(--accent);display:block;margin-bottom:5px}.lesson-footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:5px}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 18px}.tabs button{border:1px solid var(--line);background:#fff;padding:10px 15px;border-radius:10px;font-size:14px;font-weight:650}.tabs button.active{background:var(--deep);color:#fff;border-color:var(--deep)}.formula-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.formula-grid .panel h3{margin-bottom:12px}.formula-grid .formula{font-size:15px}.formula-grid .text-link{margin-top:12px}.text-link{font-size:14px;color:var(--accent,var(--purple));display:inline-block;font-weight:700}.review-card{margin-bottom:13px}.review-card h3{font-size:16px;line-height:1.5;margin-bottom:10px}.review-card .quiz-options{grid-template-columns:repeat(3,minmax(0,1fr))}.sources-list{display:grid;gap:13px}.sources-list ul{margin:12px 0 0;padding-left:20px;line-height:1.65}.sources-list li+li{margin-top:7px}footer{display:flex;gap:15px;justify-content:space-between;flex-wrap:wrap;padding:19px 5%;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}dialog{width:min(620px,94vw);border:1px solid var(--line);border-radius:18px;padding:0;color:var(--ink);box-shadow:0 18px 100px #28244960}dialog::backdrop{background:#12142a85}.search-head{display:flex;align-items:center;gap:15px;padding:18px;border-bottom:1px solid var(--line)}.search-head input{flex:1;min-width:0;padding:9px;border:0;outline:none}.search-head button{border:0;background:#eee;border-radius:7px;font-size:24px;line-height:1;width:32px;height:32px}#search-results{max-height:50vh;overflow:auto;padding:10px}.search-result{padding:13px;display:block;width:100%;text-align:left;border:0;background:white;border-radius:10px}.search-result:hover{background:#f2f1fb}.search-result b{display:block}.search-result small{color:var(--muted)}.empty{padding:18px;color:var(--muted)}.table-wrap{overflow:auto}.trig-table{border-collapse:collapse;width:100%;font-size:14px;margin-top:14px;text-align:center}.trig-table th,.trig-table td{padding:10px 7px;border-bottom:1px solid var(--line)}.trig-table th{background:var(--tint);color:var(--accent)}.hidden{display:none!important}
+@media(max-width:1120px){.layout{grid-template-columns:238px minmax(0,1fr)}main{padding:29px 4% 45px}.topbar{padding:18px 4%}.cards{gap:10px}.subject-card{padding:17px}.hero{padding:30px}.hero-sheet{width:155px;height:175px}.lesson-content{grid-template-columns:minmax(0,1fr) minmax(210px,.36fr)}}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.sidebar{position:fixed;left:0;top:0;width:265px;z-index:5;transform:translateX(-110%);transition:.22s;box-shadow:20px 0 50px #14173527}.sidebar.open{transform:translateX(0)}.menu{display:block}.topbar{justify-content:flex-start}.search-trigger{margin-left:auto}.hero-art{display:none}.hero{grid-template-columns:1fr}.hero h1{font-size:2.55rem}.lesson-content{grid-template-columns:minmax(0,1fr) minmax(205px,.4fr)}}
+@media(max-width:650px){main{padding:20px 15px 40px}.topbar{padding:15px;gap:10px}.search-trigger{gap:0;padding:12px}.search-trigger span:not(.mag),kbd{display:none}#crumb{font-size:13px}.hero{padding:24px;min-height:0;border-radius:18px}.hero h1{font-size:2.2rem}.hero p{font-size:15px}.stats{gap:7px;margin:12px 0 25px}.stat{padding:11px;display:flex;flex-direction:column;align-items:flex-start;gap:0}.stat b{font-size:1.3rem}.stat span{font-size:12px}.section-head{align-items:flex-start;flex-direction:column;gap:4px}.cards{grid-template-columns:1fr}.subject-card{min-height:0;display:grid;grid-template-columns:50px 1fr;column-gap:14px;align-items:center;padding:17px}.subject-card .subject-symbol{grid-row:span 2;margin:0;width:48px;height:48px}.subject-card p{margin:3px 0 10px}.subject-card .progress,.subject-card small{grid-column:1/-1}.home-bottom{grid-template-columns:1fr}.panel,.content-stack .panel{padding:18px}.lesson-row{grid-template-columns:36px minmax(0,1fr) auto;gap:9px;padding:13px}.lesson-num{width:34px;height:34px}.lesson-row .duration{display:none}.lesson-row strong{font-size:15px}.lesson-row .desc{font-size:13px}.state-dot{font-size:11px;padding:6px}.page-heading .subject-symbol{width:48px;height:48px;flex:none}.page-heading{gap:12px}.page-heading h1{font-size:1.9rem}.subject-intro{align-items:flex-start}.subject-intro .progress{width:100px}.lesson-content{display:flex;flex-direction:column}.side-stack{position:static;order:-1;width:100%}.side-stack .mistake,.side-stack .lesson-map{display:none}.content-stack{width:100%}.lesson-controls{gap:8px}.lesson-controls .primary{width:100%}.toggle{width:100%}.toggle button{flex:1;font-size:13px}.formula-grid{grid-template-columns:1fr}.review-card .quiz-options{grid-template-columns:1fr}.hero .primary{width:100%}.lesson-footer button{flex:1}.footer{padding:15px}.formula{font-size:15px}.lesson-header h1{font-size:1.9rem}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}@media print{.sidebar,.topbar,.lesson-controls,.lesson-footer,footer,.tabs{display:none}.layout{display:block}main{padding:0}.panel{break-inside:avoid;box-shadow:none}.formula-grid{display:block}.formula-grid .panel{margin-bottom:12px}}
+@media(max-width:650px){.side-stack .mistake{display:block}.side-stack .mistake h3{margin-bottom:7px}}
+
+</style><style>.hub-return{display:inline-flex;align-items:center;justify-content:center;color:#5141ac;text-decoration:none;font:700 13px/1.3 system-ui,sans-serif;padding:8px 12px;background:#eeebff;border-radius:10px;white-space:nowrap;min-height:36px}.hub-return:hover{background:#e1dbff}@media(max-width:500px){.hub-return{font-size:11px;padding:6px 8px;min-height:30px;white-space:normal;max-width:90px}}</style></head>
+<body><a class="skip" href="#main">К содержанию</a><div class="layout">
+<aside class="sidebar" id="sidebar">
+ <a class="brand" href="#home" aria-label="Главная"><span class="brandmark">S<span>8</span></span><span>СОЧ <b>/</b> Подготовка<small>8 класс · 2 четверть</small></span></a>
+ <nav aria-label="Основная навигация"><div class="nav-label">ОБУЧЕНИЕ</div>
+ <button class="nav-btn" data-route="home"><span class="nav-icon">⌂</span> Обзор</button>
+ <div id="subject-nav"></div>
+ <div class="nav-label bottom-label">ИНСТРУМЕНТЫ</div><button class="nav-btn" data-route="formulas"><span class="nav-icon">ƒ</span> Шпаргалка</button><button class="nav-btn" data-route="review"><span class="nav-icon">✓</span> Самопроверка</button><button class="nav-btn" data-route="sources"><span class="nav-icon">≡</span> Источники</button></nav>
+ <div class="side-progress"><div class="mini-heading">Твой прогресс <b id="side-pct">0%</b></div><div class="progress"><div id="side-fill"></div></div><p id="side-count">0 из 24 уроков</p><small>Сохраняется на этом устройстве</small></div>
+</aside>
+<div class="shell"><header class="topbar"><button id="menu" class="menu" aria-label="Открыть меню" aria-expanded="false">☰</button><div id="crumb">Обзор курса</div><a class="hub-return" href="./index.html" aria-label="Все разделы СОЧ">← Все разделы</a><button class="search-trigger" id="search-trigger"><span class="mag"></span><span>Найти тему</span><kbd>Ctrl K</kbd></button></header><main id="main" tabindex="-1"></main><footer>Подготовка к СОЧ · 8 класс <span>Материалы для обучения, не официальный вариант экзамена.</span></footer></div>
+</div>
+<dialog id="search-dialog"><div class="search-head"><span class="mag"></span><input id="search-input" placeholder="Например: Виета, Пифагор, Кулон" aria-label="Поиск темы"><button id="search-close" aria-label="Закрыть">×</button></div><div id="search-results"></div></dialog>
+<script>
+const subjects = [
+ {id:'alg',name:'Алгебра',icon:'x²',color:'#6158d8',description:'Квадратные уравнения',source:'КТП алгебры, 2-я четверть, уроки 25–48; образец СОЧ'},
+ {id:'geo',name:'Геометрия',icon:'△',color:'#007c81',description:'Прямоугольные треугольники и тригонометрия',source:'КТП геометрии, раздел 8.2А; Солтан и др., «Геометрия», 8 класс, 2018; образец СОЧ'},
+ {id:'phy',name:'Физика',icon:'⚡',color:'#c66b28',description:'Термодинамика и электростатика',source:'КТП физики, уроки 14–22; Кронгарт, Насохова, «Физика», 8 класс, 2018; фото СОЧ'}
+];
+// id, subject, title, time, goal, theory, formulas, steps, example, error, quiz, practice, reference, diagram
+const lessons = [
+['a1','alg','Что такое квадратное уравнение',8,'Определять вид уравнения и его коэффициенты.',
+['Квадратное уравнение — это уравнение, в котором наибольшая степень неизвестного x равна 2. Его приводят к виду ax² + bx + c = 0, где a ≠ 0.','a — старший коэффициент перед x²; b — коэффициент перед x; c — свободный член (без x). Если перед x стоит минус без числа, коэффициент равен −1.','Полное: b и c не равны нулю. Неполное: b = 0 или c = 0 (или оба). Приведённое: a = 1. Эти признаки могут сочетаться. Корень — число, при подстановке которого левая часть становится равна нулю.'],
+['ax² + bx + c = 0, a ≠ 0','x² + bx + c = 0 — приведённое'],
+['Перенеси всё в левую часть, справа оставь ноль.','Приведи подобные слагаемые и расположи степени по убыванию.','Выпиши a, b, c вместе со знаками. Определи вид.'],
+['3x² − 5x = 7','3x² − 5x − 7 = 0.','a = 3, b = −5, c = −7.','Полное, неприведённое квадратное уравнение.'],
+'Не путай −5x с коэффициентом 5: знак относится к коэффициенту.',
+['Для 2x² − x − 9 = 0 чему равен b?',['1','−1','−9'],1,'Перед x стоит −1, поэтому b = −1.'],
+[['x² − 4 = 0: укажи a, b, c и вид.','a = 1, b = 0, c = −4; неполное, приведённое.'],['2x² + 3 = 5x: приведи к стандартному виду.','2x² − 5x + 3 = 0; a = 2, b = −5, c = 3.']],
+'КТП 8.2.2.1–2; СОЧ, задание 1','coeff'],
+['a2','alg','Неполные квадратные уравнения',10,'Решать неполные уравнения без дискриминанта.',
+['Если свободный член отсутствует, вынеси x за скобку. Произведение равно нулю, если хотя бы один множитель равен нулю.','Если линейного члена нет, получаем x² = число. Для положительного числа есть два противоположных корня; для нуля один; для отрицательного — нет действительных корней.'],
+['ax² + bx = 0 ⇒ x(ax + b) = 0','ax² + c = 0 ⇒ x² = −c/a','ax² = 0 ⇒ x = 0'],
+['Определи, какое слагаемое отсутствует.','Вынеси x или вырази x².','Найди все корни; проверь подстановкой.'],
+['2x² − 8x = 0','2x(x − 4) = 0.','2x = 0 или x − 4 = 0.','Ответ: 0 и 4.'],
+'Нельзя делить обе части на x: можно потерять корень x = 0.',
+['Сколько действительных корней у x² + 9 = 0?',['0','1','2'],0,'x² = −9 невозможно для действительного x.'],
+[['5x² − 45 = 0','x² = 9; x = −3 и 3.'],['3x² + 12x = 0','3x(x + 4) = 0; x = 0, −4.']],
+'КТП 8.2.2.3','roots'],
+['a3','alg','Дискриминант и формула корней',16,'Находить число действительных корней и решать полные уравнения.',
+['Дискриминант D позволяет узнать число действительных корней до решения. Он строится из коэффициентов a, b, c.','D > 0 — два разных корня; D = 0 — один действительный корень (двукратный); D < 0 — действительных корней нет.','Если D ≥ 0, применяй формулу. В знаменателе всё выражение 2a. Если b чётный, можно использовать D₁ = (b/2)² − ac и x = (−b/2 ± √D₁)/a.'],
+['D = b² − 4ac','x₁,₂ = (−b ± √D)/(2a)','D = 0: x = −b/(2a)'],
+['Запиши a, b, c со знаками.','Вычисли D по формуле.','По знаку D выбери число корней.','Подставь в формулу, отдельно вычисли x₁ и x₂.'],
+['2x² − 7x + 3 = 0','a = 2, b = −7, c = 3.','D = (−7)² − 4·2·3 = 49 − 24 = 25.','x₁ = (7 + 5)/4 = 3; x₂ = (7 − 5)/4 = 1/2.'],
+'(-7)² = 49, а не −49. Не забывай знак минус перед b.',
+['Каково число корней у x² + 4x + 4 = 0?',['Два','Один','Ни одного'],1,'D = 16 − 16 = 0, корень x = −2.'],
+[['x² − 6x + 5 = 0','D = 16; x = 1, 5.'],['3x² + 2x + 4 = 0','D = 4 − 48 = −44; действительных корней нет.']],
+'КТП 8.2.2.3; СОЧ, задания 1 и 3','disc'],
+['a4','alg','Теорема Виета',12,'Находить корни по сумме и произведению; составлять уравнение.',
+['Если у квадратного уравнения есть действительные корни, то их сумма и произведение связаны с коэффициентами. Для x² + px + q = 0 сумма равна −p, произведение q.','Обратная теорема: если два числа имеют такую сумму и произведение, они являются корнями. Поэтому для известных корней можно сразу составить уравнение.','Если c/a < 0, корни имеют разные знаки; если c/a > 0, одинаковые (при существовании корней).'],
+['x₁ + x₂ = −b/a','x₁·x₂ = c/a','x² − (x₁ + x₂)x + x₁x₂ = 0'],
+['Для составления уравнения найди сумму S и произведение P.','Подставь их в x² − Sx + P = 0.','Для решения подбери два числа и проверь обе зависимости.'],
+['Составить уравнение с корнями −2 и 7','S = −2 + 7 = 5.','P = (−2)·7 = −14.','Ответ: x² − 5x − 14 = 0.'],
+'У коэффициента при x знак противоположен сумме корней.',
+['Корни x² + 5x + 6 = 0?',['2 и 3','−2 и −3','−1 и 6'],1,'Сумма −5, произведение 6.'],
+[['Составь уравнение по корням −4 и 3.','S = −1, P = −12; x² + x − 12 = 0.'],['x² − 9x + 20 = 0','x = 4 и 5: сумма 9, произведение 20.']],
+'КТП 8.2.2.4; СОЧ, задание 2','vieta'],
+['a5','alg','Квадратный трёхчлен и множители',14,'Выделять полный квадрат и раскладывать трёхчлен.',
+['Квадратный трёхчлен — выражение ax² + bx + c. Его корни обращают выражение в ноль. Если корни существуют, трёхчлен можно представить произведением множителей.','При D = 0 получаем a(x − x₀)²; при D < 0 действительных линейных множителей нет.','Выделение полного квадрата: прибавь и вычти квадрат половины коэффициента при x после вынесения a. Это пригодится даже без действительных корней.'],
+['ax² + bx + c = a(x − x₁)(x − x₂)','x² + 2mx + m² = (x + m)²','ax² + bx + c = a(x + b/(2a))² − D/(4a)'],
+['Найди корни через D или Виета.','Запиши a(x − x₁)(x − x₂).','Для полного квадрата сначала вынеси a из членов с x, затем добавь и вычти (b/(2a))² внутри скобок.'],
+['Разложить 2x² − 10x + 12','2(x² − 5x + 6).','По Виета: x₁ = 2, x₂ = 3.','Итого: 2(x − 2)(x − 3). Например, x² − 6x + 11 = (x − 3)² + 2.'],
+'При a ≠ 1 не теряй множитель a; x − (−3) = x + 3.',
+['x² + 8x + 16 равно…',['(x + 4)²','(x − 4)²','(x + 8)²'],0,'Это формула квадрата суммы.'],
+[['Разложи x² − x − 12.','Корни 4, −3; (x − 4)(x + 3).'],['Выдели квадрат: x² + 10x + 18.','(x + 5)² − 7.']],
+'КТП 8.2.1.1–3; СОЧ, задание 4','square'],
+['a6','alg','Алгебраические дроби и ОДЗ',15,'Сокращать дроби и решать дробно-рациональные уравнения.',
+['Знаменатель дроби не может равняться нулю. ОДЗ (область допустимых значений) записывают до преобразований.','Сокращать разрешается только общие множители, но не отдельные слагаемые. Разложи многочлены на множители через корни или формулы сокращённого умножения.','В уравнении с дробями умножь обе части на общий знаменатель, реши полученное уравнение и обязательно исключи значения вне ОДЗ.'],
+['(x² − a²) = (x − a)(x + a)','A/B = 0 ⇔ A = 0, B ≠ 0','AC/BC = A/B, при B·C ≠ 0'],
+['Запиши ОДЗ по исходным знаменателям.','Разложи числитель и знаменатель на множители или найди общий знаменатель.','Сократи/избавься от дробей.','В уравнении проверь корни по ОДЗ.'],
+['Сократить (x² − 9)/(x² − 3x)','ОДЗ: x ≠ 0, x ≠ 3.','(x − 3)(x + 3) / [x(x − 3)].','Получаем (x + 3)/x; исходные ограничения сохраняются.'],
+'После сокращения x − 3 число 3 всё равно исключено.',
+['ОДЗ дроби (x + 2)/(x − 5)?',['x ≠ −2','x ≠ 5','Все числа'],1,'Запрещён ноль знаменателя: x − 5 = 0 при x = 5.'],
+[['Сократи (x² − 4)/(x² + 2x).','(x − 2)/x; x ≠ 0, −2.'],['Реши x/(x − 1) = 2/(x + 1).','ОДЗ x ≠ ±1. x(x+1)=2(x−1); x²−x+2=0; D=−7, действительных корней нет.']],
+'КТП 8.2.1.3, 8.2.2.6; СОЧ, задание 4 и уравнения','fraction'],
+['a7','alg','Замена переменной',13,'Решать биквадратные и другие уравнения, приводимые к квадратным.',
+['В биквадратном уравнении x⁴ и x² удобно заменить на t² и t, где t = x². Тогда t ≥ 0.','После нахождения t нужно вернуться к x. Положительное t даёт два корня, ноль — один, отрицательное — ни одного действительного.','Если несколько раз встречается одно выражение, например x + 1 или x² + x, тоже можно обозначить его t; затем решить обратную замену.'],
+['ax⁴ + bx² + c = 0','t = x², t ≥ 0 ⇒ at² + bt + c = 0','x = ±√t при t > 0'],
+['Найди повторяющееся выражение, обозначь его t.','Реши квадратное уравнение относительно t.','Отбери допустимые t; сделай обратную замену.','Реши полученные уравнения относительно x.'],
+['x⁴ − 5x² + 4 = 0','t = x², t ≥ 0. t² − 5t + 4 = 0.','t₁ = 1, t₂ = 4.','x² = 1 или x² = 4 ⇒ x = −2, −1, 1, 2.'],
+'Ответ t = 1, 4 — не ответ исходного уравнения: вернись к x.',
+['Если t = x² = −4, то…',['x = −2','x = ±2','Действительных x нет'],2,'Квадрат действительного числа неотрицателен.'],
+[['x⁴ − 10x² + 9 = 0','t = 1, 9; x = ±1, ±3.'],['(x + 2)² − 3(x + 2) + 2 = 0','t = x+2 = 1 или 2; x = −1, 0.']],
+'КТП 8.2.2.7; уравнения СОЧ','substitute'],
+['a8','alg','Уравнения с модулем',14,'Раскрывать модуль по случаям и решать квадратные уравнения.',
+['Модуль — расстояние от числа до нуля: |u| ≥ 0. Если u ≥ 0, |u| = u; если u < 0, |u| = −u.','В уравнении |ax² + bx| + c = 0 перенеси c: |u| = −c. При −c < 0 решений нет; при −c ≥ 0 реши u = −c и u = c.','В уравнении ax² + b|x| + c = 0 введи t = |x| ≥ 0; x² = t². После решения верни x = ±t, а для t = 0 получи только x = 0.'],
+['|u| = k, k ≥ 0 ⇒ u = ±k','t = |x| ≥ 0; x² = t²'],
+['Изолируй модуль либо введи t = |x|.','Реши полученные квадратные уравнения.','Проверь ограничения и убери повторяющиеся корни.'],
+['x² − 5|x| + 6 = 0','Пусть t = |x| ≥ 0. t² − 5t + 6 = 0.','t = 2 или 3; оба допустимы.','Ответ: x = −3, −2, 2, 3.'],
+'|u| = −2 не имеет решений: модуль не может быть отрицательным.',
+['Уравнение |x² − 4| = 0 имеет корни…',['0','−2 и 2','4'],1,'x² − 4 = 0.'],
+[['x² − 3|x| + 2 = 0','t = 1,2; x = ±1, ±2.'],['|x² − 3x| = 4','x²−3x=4 ⇒ x=−1,4; x²−3x=−4 ⇒ D=−7, корней нет.']],
+'КТП 8.2.2.5','abs'],
+['g1','geo','Стороны и тригонометрические отношения',14,'Определять гипотенузу, катеты и вычислять sin, cos, tg, ctg.',
+['У прямоугольного треугольника один угол равен 90°. Гипотенуза находится напротив прямого угла и длиннее каждого катета. Острые углы в сумме дают 90°.','Относительно выбранного острого угла α один катет лежит напротив (противолежащий), второй касается угла (прилежащий). При смене угла они меняются ролями.','Синус и косинус — отношения катетов к гипотенузе, тангенс и котангенс — отношения катетов.'],
+['sin α = противолежащий / гипотенуза','cos α = прилежащий / гипотенуза','tg α = противолежащий / прилежащий','ctg α = прилежащий / противолежащий'],
+['Найди прямой угол, подпиши гипотенузу.','Отметь выбранный угол и назови катеты относительно него.','Выбери нужное отношение и сократи дробь.'],
+['Для угла A в треугольнике ABC: ∠C=90°, AC=8, BC=6, AB=10','BC — противолежащий, AC — прилежащий.','sin A = 6/10 = 3/5; cos A = 8/10 = 4/5.','tg A = 6/8 = 3/4; ctg A = 8/6 = 4/3.'],
+'Относительно B синус равен AC/AB, а не BC/AB.',
+['Если AB — гипотенуза, ∠C = 90°, sin A равен…',['AC/AB','BC/AB','BC/AC'],1,'Напротив A находится BC.'],
+[['AC=12, BC=5, AB=13. Найди sin A и tg A.','sin A=5/13, tg A=5/12.'],['В том же треугольнике найди cos B и ctg B.','cos B=5/13, ctg B=5/12.']],
+'КТП 8.1.3.2; учебник §14, 16, стр. 75–77, 83–87; СОЧ №1','triangle'],
+['g2','geo','Теорема Пифагора и обратная',14,'Находить неизвестную сторону и учитывать все возможные случаи.',
+['Прямоугольный треугольник: сумма квадратов катетов равна квадрату гипотенузы. Обратная теорема: если квадрат наибольшей стороны равен сумме квадратов двух других, треугольник прямоугольный.','Когда даны две стороны без указания, какая из них гипотенуза, проверь оба варианта: обе — катеты либо большая — гипотенуза. Меньшая не может быть гипотенузой.','Доказательство через площадь: квадрат со стороной a+b состоит из четырёх прямоугольных треугольников площадью ab/2 и квадрата c². Поэтому (a+b)²=2ab+c², откуда c²=a²+b².'],
+['c² = a² + b²','c = √(a² + b²)','a = √(c² − b²)'],
+['Определи гипотенузу (наибольшую сторону).','Если ищешь гипотенузу — складывай квадраты; катет — вычитай.','Извлеки положительный квадратный корень.','Если тип данных сторон не указан, рассмотри два случая.'],
+['Две стороны 6 и 10. Найти третью.','Если обе являются катетами: c=√(36+100)=2√34.','Если 10 — гипотенуза: a=√(100−36)=8.','Ответ: 2√34 или 8 (в тех же единицах).'],
+'Теорема работает только в прямоугольном треугольнике; c — именно гипотенуза.',
+['Катеты 9 и 12. Гипотенуза?',['21','15','√21'],1,'√(81+144)=√225=15.'],
+[['Гипотенуза 17 см, катет 8 см.','√(289−64)=15 см.'],['Даны стороны 5 и 13 (тип не указан).','Если катеты: √194; если 13 гипотенуза: 12.']],
+'КТП 8.1.3.3; учебник §15, стр. 78–82; СОЧ №2','triangle'],
+['g3','geo','Таблица углов 30°, 45°, 60°',12,'Запоминать точные значения и находить стороны без калькулятора.',
+['Угол 30°: противолежащий катет равен половине гипотенузы; по Пифагору другой катет равен √3/2 от гипотенузы.','Угол 45°: катеты равны; при гипотенузе 1 каждый равен √2/2. Для 60° синус и косинус 30° меняются местами.','Точные значения сохраняй в виде дробей и корней. Используй таблицу, а тангенс получай делением sin на cos.'],
+['30°: sin=1/2, cos=√3/2, tg=√3/3, ctg=√3','45°: sin=cos=√2/2, tg=ctg=1','60°: sin=√3/2, cos=1/2, tg=√3, ctg=√3/3'],
+['Выбери угол.','Найди нужное значение в таблице.','Подставь его в отношение и вырази сторону.'],
+['Гипотенуза 12 см, угол 60°. Найди прилежащий катет.','cos 60° = прилежащий / 12.','cos 60° = 1/2.','Прилежащий катет = 12·1/2 = 6 см.'],
+'Не путай sin 60° = √3/2 и cos 60° = 1/2.',
+['tg 45° равен…',['√2/2','1','√3'],1,'При 45° оба катета равны.'],
+[['Гипотенуза 16, угол 30°. Противолежащий катет?','16·sin 30°=8.'],['Прилежащий катет 4, угол 60°. Противолежащий?','4·tg 60°=4√3.']],
+'КТП 8.1.3.6–7; учебник §17, стр. 88–92; СОЧ №5','trigtable'],
+['g4','geo','Высота к гипотенузе',15,'Использовать проекции катетов и среднее геометрическое.',
+['Пусть в ABC прямой угол C, высота CK падает на гипотенузу AB. Она делит AB на AK=p и KB=q. Пусть AB=c=p+q.','Из подобия треугольников ACK, BCK и ABC следуют свойства: квадрат катета равен гипотенузе, умноженной на его проекцию; квадрат высоты равен произведению отрезков.','Проекция катета AC — отрезок AK, а катета BC — KB.'],
+['AB = AK + KB','AC² = AB·AK; BC² = AB·KB','CK² = AK·KB','CK = AC·BC/AB'],
+['Нарисуй треугольник с высотой, подпиши p и q.','Вычисли c = p + q.','Для каждого катета умножь c на соответствующую проекцию и извлеки корень.','Для высоты вычисли √(p·q).'],
+['AK=9 см, KB=16 см. Найди катеты и высоту.','AB = 9+16 = 25 см.','AC=√(25·9)=15 см; BC=√(25·16)=20 см.','CK=√(9·16)=12 см. Проверка: 15²+20²=25².'],
+'Катет не равен своей проекции, а высота — не среднее арифметическое.',
+['p=4, q=9. Высота равна…',['6','13','36'],0,'√(4·9)=6.'],
+[['AK=5, KB=20. Найди высоту.','√(5·20)=10.'],['Проекции 4 и 12, найди катеты.','c=16; катеты √64=8 и √192=8√3.']],
+'КТП 8.1.3.4; учебник §15, стр. 78–79; СОЧ №4','height'],
+['g5','geo','Тригонометрические тождества',16,'Вычислять остальные функции по одной заданной и связывать дополнительные углы.',
+['Основное тождество sin²α + cos²α = 1 следует из теоремы Пифагора: a²/c² + b²/c² = 1. Для острого угла синус и косинус положительны.','tg = sin/cos, ctg = cos/sin. Их произведение равно 1, если обе функции определены. Также 1+tg²α = 1/cos²α, 1+ctg²α = 1/sin²α.','Дополнительные углы в сумме 90°: sin(90°−α)=cosα; cos(90°−α)=sinα; tg(90°−α)=ctgα, ctg(90°−α)=tgα.'],
+['sin²α + cos²α = 1','tg α = sin α / cos α; ctg α = cos α / sin α','tg α·ctg α = 1','sin(90°−α) = cos α'],
+['Из основного тождества вырази неизвестный квадрат.','Извлеки корень с правильным знаком (для острого угла плюс).','Найди tg и ctg делением.'],
+['sin α = 3/5, угол острый. Найти cos, tg, ctg.','cos²α = 1−9/25 = 16/25.','cos α=4/5.','tg α=(3/5)/(4/5)=3/4; ctg α=4/3.'],
+'√(1−sin²α) даёт модуль косинуса; знак зависит от четверти.',
+['sin α=0,6, α острый. cos α=?',['0,4','0,8','0,64'],1,'√(1−0,36)=0,8.'],
+[['cos α=12/13, острый угол. Найди sin и tg.','sin=5/13, tg=5/12.'],['sin 35° = cos какого угла?','cos 55°, потому что 35°+55°=90°.']],
+'КТП 8.1.3.21–24; учебник §17–18, стр. 90, 93–94; СОЧ №3, 6','identity'],
+['g6','geo','Четверти и знаки функций',13,'Учитывать знак sin, cos, tg, ctg для любых четвертей.',
+['На единичной окружности точка угла α имеет координаты (cos α; sin α). Косинус — горизонтальная координата x, синус — вертикальная y. Углы отсчитывают против часовой стрелки от положительного направления x.','I (0°–90°): все знаки плюс. II (90°–180°): sin +, cos −, tg/ctg −. III (180°–270°): sin −, cos −, tg/ctg +. IV (270°–360°): sin −, cos +, tg/ctg −.','Для 90° sin=1, cos=0, tg не определён, ctg=0. Для 180° sin=0, cos=−1, tg=0, ctg не определён. sin(180°−α)=sinα, cos(180°−α)=−cosα.'],
+['cos α = ±√(1−sin²α)','sin α = ±√(1−cos²α)','tg = sin/cos; ctg = cos/sin'],
+['Определи четверть и выпиши знаки.','Вычисли модуль неизвестной функции по тождеству.','Поставь правильный знак, затем вычисли отношения.'],
+['cos α = −3/5, α во II четверти. Найди остальные функции.','Во II четверти sin положителен.','sin α = √(1−9/25) = 4/5.','tg α=−4/3; ctg α=−3/4.'],
+'В III четверти обе координаты отрицательны, но их отношение положительно.',
+['В III четверти знак tg?',['−','+','0'],1,'Отрицательное число делим на отрицательное.'],
+[['sin α=−8/17, α в III четверти. Найди cos и tg.','cos=−15/17; tg=8/15.'],['Найди sin 150°, cos 150°.','sin=1/2, cos=−√3/2.']],
+'КТП: прямой и тупой углы; учебник §29, стр. 144–145; расширение до III четверти по СОЧ №3','circle'],
+['g7','geo','Решение треугольника и задачи из жизни',15,'Находить все стороны и углы, решать задачи с лестницей и расстоянием.',
+['Решить треугольник — найти неизвестные стороны и углы. В прямоугольном треугольнике достаточно двух независимых элементов, хотя бы один из них — сторона.','Если известна гипотенуза c и угол α, противолежащий катет a=c·sin α, прилежащий b=c·cos α. Если известен катет и угол, вырази нужную сторону из определения функции.','Прикладные задачи: наклонная лестница — гипотенуза, стена — вертикальный катет, земля — горизонтальный. Важно, с какой линией образован угол.'],
+['a = c·sin α; b = c·cos α','a = b·tg α; b = a·ctg α','β = 90° − α'],
+['Создай чертёж и поставь 90° между стеной и землёй.','Подпиши данные, отметь известный угол.','Выбери отношение с известной и неизвестной величиной.','Вырази неизвестную величину, подставь значения, укажи единицы.'],
+['Лестница 10 м образует 60° с землёй. Найди расстояние до стены.','Ищем горизонтальный прилежащий катет b.','cos 60° = b/10 = 1/2.','b=5 м. Высота подъёма при необходимости = 10·√3/2 = 5√3 м.'],
+'Если угол дан между лестницей и стеной, роли sin и cos поменяются.',
+['Угол с землёй 30°, лестница 8 м. Высота?',['4 м','8 м','4√3 м'],0,'Высота = 8·sin30° = 4 м.'],
+[['AB=20, ∠C=90°, sin B=0,6. Найди AC и BC.','AC=12; cos B=0,8; BC=16.'],['Лестница под 60° к земле; её основание в 3 м от стены. Длина?','c=3/cos60°=6 м.']],
+'КТП 8.1.3.7–8; учебник §19–20, стр. 95–105; СОЧ №5–6','ladder'],
+['p1','phy','Внутренняя энергия и первый закон',14,'Объяснять передачу энергии и вычислять Q, A, ΔU.',
+['Внутренняя энергия U — энергия хаотического движения и взаимодействия частиц тела. Она может изменяться при теплопередаче или совершении работы.','Первый закон термодинамики: количество теплоты, сообщённое газу, идёт на изменение внутренней энергии и работу, совершённую газом. В учебнике используется запись Q = ΔU + A.','Q>0, когда газ получает тепло, Q<0 — отдаёт. A>0 при расширении, A<0 при сжатии (работа газа). Если работа совершается над газом, Aвнеш = −A.','При постоянном давлении A=p·ΔV. Давление в Па, объём в м³, Q, A и ΔU в джоулях.'],
+['Q = ΔU + A','ΔU = Q − A','A = p(V₂ − V₁) при p = const'],
+['Запиши данные в СИ (кДж → Дж).','Выясни, кто совершает работу и получает ли газ тепло.','Вырази искомую величину из первого закона.','Подставь числа со знаками и подпиши Дж.'],
+['Газ получил 700 Дж тепла и совершил работу 250 Дж.','Q=700 Дж, A=250 Дж.','ΔU=Q−A=700−250.','Ответ: внутренняя энергия увеличилась на 450 Дж.'],
+'При сжатии работа самого газа отрицательна; не перепутай её с работой внешних сил.',
+['Газ получил 100 Дж и совершил 40 Дж. ΔU?',['140 Дж','60 Дж','−60 Дж'],1,'ΔU=100−40=60 Дж.'],
+[['ΔU=300 Дж, работа газа 200 Дж. Найди Q.','Q=500 Дж.'],['Газ отдал 50 Дж, внешние силы сжали его, совершив 120 Дж. ΔU?','Q=−50, A=−120; ΔU=70 Дж.']],
+'КТП 8.3.2.17; учебник §14, стр. 60–63; фото СОЧ №5','energy'],
+['p2','phy','Второй закон и необратимость',10,'Объяснять направление тепловых процессов.',
+['Первый закон говорит о сохранении энергии, но сам по себе не определяет, в какую сторону пойдёт процесс.','Второй закон: теплота самопроизвольно переходит от более горячего тела к более холодному, а не наоборот. Чтобы перенести теплоту от холодного к горячему, нужен другой процесс, например затрата работы холодильника.','Необратимость означает, что система не возвращается сама в исходное состояние вместе с окружающей средой. Нельзя создать циклический тепловой двигатель, превращающий всю полученную теплоту в работу без иных изменений.'],
+['Tгор > Tхол ⇒ самопроизвольная передача Q от горячего к холодному','η < 100% для циклического теплового двигателя между двумя резервуарами'],
+['Определи, какие тела имеют разные температуры.','Укажи естественное направление передачи тепла.','Объясни, почему обратный процесс требует внешнего воздействия.'],
+['Горячий чай в комнате остывает.','Температура чая выше температуры воздуха.','Чай отдаёт энергию воздуху до приближения к тепловому равновесию.','Обратный процесс сам по себе не произойдёт.'],
+'Не путай сохранение энергии с невозможностью полностью обратить тепловой процесс.',
+['Теплота сама переходит…',['От холодного к горячему','От горячего к холодному','Всегда в обе стороны одинаково'],1,'Самопроизвольный суммарный поток направлен к более холодному телу.'],
+[['Почему лёд тает в тёплой комнате?','Получает энергию от более тёплого воздуха.'],['Почему холодильнику нужна электроэнергия?','Для переноса тепла от холодной камеры к более тёплой комнате нужна работа.']],
+'КТП 8.3.2.18; учебник §15, стр. 63–65','heatflow'],
+['p3','phy','Тепловые машины и двигатели',13,'Понимать состав машины, преобразование энергии, ДВС и турбину.',
+['Тепловой двигатель преобразует часть внутренней энергии нагретого рабочего тела в механическую работу. Основные части: нагреватель, рабочее тело (газ или пар), холодильник (принимает отведённую теплоту).','В двигателе внутреннего сгорания смесь топлива и воздуха сгорает внутри цилиндра. В типичном четырёхтактном бензиновом ДВС: впуск смеси, сжатие, рабочий ход после воспламенения, выпуск отработавших газов.','В паровой турбине поток пара вращает лопатки ротора, преобразуя энергию пара в механическое вращение. На электростанции турбина вращает генератор.'],
+['Энергия топлива → внутренняя энергия газа → механическая работа','Q₁ = A + Q₂ за цикл'],
+['Рассмотри, откуда поступает теплота.','Определи рабочее тело, которое расширяется или движется.','Опиши, как возникает полезная механическая работа и куда уходит оставшаяся теплота.'],
+['Объяснить, как работает ДВС.','Впуск: поршень движется вниз, поступает смесь.','Сжатие: поршень вверх, смесь сжимается.','Рабочий ход: продукты сгорания расширяются и толкают поршень; выпуск: газы удаляются.'],
+'Только рабочий ход непосредственно даёт полезную работу расширения; у реального двигателя есть потери.',
+['Что вращает ротор паровой турбины?',['Поток пара','Холодильник','Электрический заряд'],0,'Пар передаёт энергию лопаткам.'],
+[['Назови три основных элемента теплового двигателя.','Нагреватель, рабочее тело, холодильник.'],['Какую энергию превращает тепловой двигатель в полезную работу?','Часть полученной тепловой энергии — в механическую.']],
+'КТП 8.3.2.20, 22; учебник §16, стр. 66–70; фото СОЧ №4','engine'],
+['p4','phy','КПД теплового двигателя и экология',16,'Вычислять КПД, работу и теплоту; оценивать потери и экологию.',
+['Коэффициент полезного действия η — доля полученной теплоты, превращённая в полезную работу. Q₁ — теплота от нагревателя, Q₂ — отданная холодильнику (обе берутся положительными по величине), A=Q₁−Q₂.','Если η дан в процентах, для расчёта работы или теплоты сначала раздели его на 100. Идеальный предел Карно: ηmax=1−T₂/T₁, где температуры в кельвинах.','Реальный КПД повышают уменьшением трения, теплопотерь, улучшением сгорания и использованием отходящего тепла там, где это возможно. Сжигание топлива приводит к выбросам CO₂, загрязнителей воздуха и тепловому воздействию на среду. Снижение расхода топлива, очистка выбросов и альтернативные источники энергии уменьшают вред.'],
+['η = A/Q₁ = (Q₁ − Q₂)/Q₁','η% = (A/Q₁)·100%','Q₁ = A/η; A = ηQ₁; Q₂ = Q₁ − A','ηmax = 1 − T₂/T₁; T(К) ≈ t(°C)+273'],
+['Запиши Q₁, Q₂, A и η по условию.','Переведи проценты в долю и сведи единицы.','Вырази искомое и вычисли.','Проверь: A меньше Q₁, КПД меньше 100%.'],
+['Двигатель имеет КПД 25% и совершает 150 Дж работы. Найди Q₁.','η = 25/100 = 0,25.','Q₁ = A/η = 150/0,25 = 600 Дж.','Q₂ = 600−150 = 450 Дж.'],
+'Не подставляй 25 вместо 0,25 в Q₁=A/η.',
+['Q₁=500 Дж, A=200 Дж. КПД?',['20%','40%','60%'],1,'200/500·100%=40%.'],
+[['КПД 40%, работа 240 Дж. Найди Q₁.','Q₁=240/0,4=600 Дж.'],['Q₁=1,2 кДж, Q₂=800 Дж. Найди A и η.','Q₁=1200 Дж; A=400 Дж; η≈33,3%.']],
+'КТП 8.3.2.19, 21, 23; учебник §16, стр. 67–74; фото СОЧ №4','eff'],
+['p5','phy','Электрический заряд и электризация',13,'Объяснять свойства зарядов, трение, индукцию, проводники и диэлектрики.',
+['Заряды бывают положительными и отрицательными. Одноимённые отталкиваются, разноимённые притягиваются; силы взаимодействия равны по модулю и противоположны по направлению.','Электрон имеет отрицательный заряд, протон положительный. Нейтральное тело имеет равные по модулю суммарные положительный и отрицательный заряды. При трении электроны могут перейти с одного тела на другое, протоны в твёрдых телах обычно не переходят.','При индукции внешнее электрическое поле перераспределяет заряды проводника без касания; для получения постоянного суммарного заряда может потребоваться заземление. В проводниках есть подвижные носители заряда (металлы), в диэлектриках они практически отсутствуют (резина, стекло), но возможна поляризация.','Электризация полезна в электрофильтрах и окраске; нежелательна из-за искр, притяжения пыли и повреждения электроники.'],
+['q измеряется в кулонах (Кл)','e = 1,6·10⁻¹⁹ Кл; q = ne (n — целое со знаком)'],
+['Определи исходное состояние тела.','Укажи, получило оно электроны или потеряло.','Из избытка/недостатка электронов определи знак.','Для взаимодействия сравни знаки зарядов.'],
+['Эбонитовую палочку потёрли о шерсть. Почему палочка отрицательна?','При трении часть электронов переходит с шерсти на эбонит.','На палочке появляется избыток электронов.','Поэтому её суммарный заряд отрицательный, а шерсть получает положительный.'],
+'Заряд при трении не создаётся из ничего: происходит перенос электронов.',
+['Два отрицательных заряда…',['Притягиваются','Отталкиваются','Не взаимодействуют'],1,'Одноимённые заряды отталкиваются.'],
+[['Тело потеряло электроны. Какой знак заряда?','Положительный.'],['Почему металлический предмет легче перераспределяет заряд, чем пластик?','В металле есть подвижные электроны; пластик — диэлектрик.']],
+'КТП 8.4.1.1–3; учебник §17, 21, стр. 76–83, 96–100; фото СОЧ №1, 3','charges'],
+['p6','phy','Закон сохранения заряда',12,'Решать задачи о разделении и объединении заряженных тел.',
+['В электрически изолированной системе алгебраическая сумма зарядов сохраняется. Положительные и отрицательные заряды нужно складывать со знаками.','При разделении заряженной капли суммарный исходный заряд равен сумме зарядов частей. При соединении изолированных тел их общий заряд равен сумме исходных.','Элементарный заряд — минимальный по модулю свободный заряд электрона или протона; заряд кратен e. При контакте одинаковых проводящих шаров заряд распределяется поровну (если система изолирована, шары одинаковы и других полей нет).'],
+['qдо = qпосле','q₀ = q₁ + q₂ ⇒ q₂ = q₀ − q₁','N = |q|/e'],
+['Запиши исходный суммарный заряд со знаком.','Составь равенство зарядов до и после.','Вырази неизвестный заряд.','Следи: вычитание отрицательного числа даёт сложение.'],
+['Капля имела заряд +3q. От неё отделили каплю −2q.','+3q = (−2q) + qост.','qост = 3q − (−2q) = 5q.','Ответ: +5q.'],
+'Не складывай модули зарядов, закон использует алгебраическую сумму.',
+['Исходный заряд +4q, отделили часть −q. Остаток?',['+3q','−5q','+5q'],2,'4q−(−q)=5q.'],
+[['Тела имеют +6 нКл и −10 нКл. Общий заряд?','−4 нКл.'],['Два одинаковых изолированных шара +8 нКл и −2 нКл соприкоснулись. Заряд каждого?','(8−2)/2=+3 нКл.']],
+'КТП 8.4.1.4; учебник §18, стр. 84–88; фото СОЧ №2','chargecon'],
+['p7','phy','Закон Кулона',14,'Рассчитывать силу взаимодействия и переводить единицы в СИ.',
+['Закон Кулона определяет модуль силы между двумя неподвижными точечными зарядами в вакууме. Сила растёт при увеличении модулей зарядов и убывает обратно пропорционально квадрату расстояния.','Для воздуха в школьных задачах часто используют приближение вакуума. k≈9·10⁹ Н·м²/Кл². Направление определяют отдельно по знакам зарядов.','Микрокулон (мкКл) = 10⁻⁶ Кл, нанокулон (нКл) = 10⁻⁹ Кл; 1 см = 0,01 м. Не забывай возводить расстояние в квадрат.'],
+['F = k|q₁q₂|/r²','k ≈ 9·10⁹ Н·м²/Кл²','r = √(k|q₁q₂|/F)'],
+['Переведи оба заряда в кулоны, расстояние — в метры.','Подставь модули зарядов и r².','Вычисли силу в ньютонах. Определи притяжение или отталкивание.'],
+['q₁=2 мкКл, q₂=−3 мкКл, r=0,3 м.','q₁=2·10⁻⁶ Кл, |q₂|=3·10⁻⁶ Кл.','F=9·10⁹·6·10⁻¹²/0,09.','F=0,6 Н, заряды притягиваются.'],
+'При удвоении расстояния сила уменьшается в четыре раза, а не в два.',
+['Если увеличить r в 3 раза, сила…',['Уменьшится в 3 раза','Уменьшится в 9 раз','Увеличится в 9 раз'],1,'F ∼ 1/r².'],
+[['q₁=q₂=1 мкКл, r=0,1 м. Найди F.','F=9·10⁹·10⁻¹²/0,01=0,9 Н.'],['Силы при 20 см и 40 см: как соотносятся?','На расстоянии 40 см сила в 4 раза меньше.']],
+'КТП 8.4.1.5; учебник §18, стр. 84–88','coulomb'],
+['p8','phy','Электрическое поле и напряжённость',14,'Определять направление поля и силу, действующую на заряд.',
+['Электрическое поле существует вокруг зарядов и действует на другие заряды. Напряжённость E — сила, приходящаяся на единичный положительный пробный заряд.','Линии напряжённости выходят из положительных зарядов и входят в отрицательные; они не пересекаются, густота показывает относительную напряжённость. В однородном поле линии параллельны и одинаково густы.','На положительный заряд сила направлена вдоль E, на отрицательный — против E. Для точечного источника в вакууме E=k|Q|/r².'],
+['E = F/|q|, единицы Н/Кл или В/м','F = |q|E; векторно F = qE','E = k|Q|/r²'],
+['Вычисли q в Кл, E в Н/Кл.','Выбери E=F/|q| или F=|q|E.','Для направления: плюс вдоль поля, минус против поля.'],
+['E=2000 Н/Кл, q=−4 мкКл. Найди силу.','|q|=4·10⁻⁶ Кл.','F=4·10⁻⁶·2000=0,008 Н.','Сила направлена против линий электрического поля.'],
+'Отрицательный заряд не означает отрицательный модуль силы.',
+['Куда направлена сила на отрицательный заряд в поле?',['Вдоль E','Против E','Всегда вверх'],1,'Вектор F=qE; отрицательный q меняет направление.'],
+[['F=0,03 Н, q=3 мкКл. Найди E.','E=0,03/(3·10⁻⁶)=10000 Н/Кл.'],['E=500 Н/Кл, q=+2 мкКл. Найди F.','F=0,001 Н, вдоль E.']],
+'КТП 8.4.1.6–8; учебник §19, стр. 88–93','field'],
+['p9','phy','Потенциал, напряжение, конденсатор',15,'Объяснять энергетические свойства поля и рассчитывать ёмкость.',
+['Потенциал φ — потенциальная энергия единичного положительного заряда относительно выбранного нуля. Разность потенциалов U=φ₁−φ₂ (напряжение) характеризует работу поля при перемещении положительного заряда между точками.','Для перемещения из 1 в 2 работа поля A=q(φ₁−φ₂). Потенциал и напряжение измеряют в вольтах (1 В=1 Дж/Кл). В однородном поле при перемещении вдоль поля U=Ed.','Конденсатор — два проводника (обкладки), разделённые диэлектриком. Он накапливает равные по модулю противоположные заряды и энергию электрического поля. Электроёмкость C показывает, какой заряд приходится на единицу напряжения.'],
+['φ = Wₚ/q; U = φ₁ − φ₂','A = qU; U = A/q','C = |q|/U; q = CU (по модулю)','1 мкФ = 10⁻⁶ Ф; 1 нФ = 10⁻⁹ Ф'],
+['Для работы или напряжения выпиши q, A, U.','Для конденсатора выпиши C, |q|, U и переведи приставки в СИ.','Вырази неизвестное, подставь числа, запиши единицы.'],
+['Конденсатор ёмкостью 6 мкФ заряжен до 12 В.','C=6·10⁻⁶ Ф, U=12 В.','|q|=CU=6·10⁻⁶·12=72·10⁻⁶ Кл.','Ответ: 72 мкКл на каждой обкладке по модулю, знаки противоположны.'],
+'Кулон (Кл) — заряд, фарад (Ф) — ёмкость, вольт (В) — напряжение.',
+['Если C=2 мкФ, U=5 В, заряд?',['2,5 мкКл','10 мкКл','0,4 мкКл'],1,'q=CU=2·5=10 мкКл.'],
+[['Поле совершило 0,02 Дж работы над зарядом +4 мКл. Найди U.','U=0,02/0,004=5 В.'],['Заряд 30 мкКл, напряжение 10 В. Найди C.','C=3 мкФ.']],
+'КТП 8.4.1.9–10; учебник §20, 22, стр. 93–96, 100–105','capacitor']
+].map(([id,subject,title,time,goal,theory,formulas,steps,example,error,quiz,practice,reference,diagram])=>({id,subject,title,time,goal,theory,formulas,steps,example,error,quiz,practice,reference,diagram}));
+
+</script><script>
+const $=s=>document.querySelector(s);
+const main=$('#main'), sidebar=$('#sidebar'), subjectNav=$('#subject-nav');
+const byId=id=>lessons.find(l=>l.id===id), subj=id=>subjects.find(s=>s.id===id), inSubject=id=>lessons.filter(l=>l.subject===id);
+const read=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
+let completed=new Set(read('soch8-completed-v1',[]).filter(id=>byId(id)));
+let answers=read('soch8-answers-v1',{}), mode=read('soch8-mode-v1','full'), filter='all';
+const save=()=>{try{localStorage.setItem('soch8-completed-v1',JSON.stringify([...completed]));localStorage.setItem('soch8-answers-v1',JSON.stringify(answers));localStorage.setItem('soch8-mode-v1',JSON.stringify(mode))}catch{}};
+const tint={alg:'#eeecfd',geo:'#e4f5f2',phy:'#fff0e3'};
+const styling=s=>`style="--accent:${s.color};--tint:${tint[s.id]}"`;
+const percent=(a,b)=>Math.round(a/b*100);
+const doneCount=id=>inSubject(id).filter(l=>completed.has(l.id)).length;
+const firstIncomplete=id=>lessons.find(l=>(!id||l.subject===id)&&!completed.has(l.id))||lessons.find(l=>!id||l.subject===id);
+function route(to){if(location.hash==='#'+to)render();else location.hash=to;closeMenu();}
+function updateProgress(){
+ $('#side-pct').textContent=percent(completed.size,lessons.length)+'%';
+ $('#side-fill').style.width=percent(completed.size,lessons.length)+'%';
+ $('#side-count').textContent=`${completed.size} из ${lessons.length} уроков`;
+ subjectNav.innerHTML=subjects.map(s=>`<button class="nav-btn" data-route="${s.id}"><span class="nav-icon" style="color:${s.color}">${s.icon}</span>${s.name}<span class="nav-count">${doneCount(s.id)}/${inSubject(s.id).length}</span></button>`).join('');
+}
+function setNav(id){document.querySelectorAll('.nav-btn').forEach(el=>{const active=el.dataset.route===id;el.classList.toggle('active',active);if(active)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current')})}
+function progressBar(n,total){return `<div class="progress" aria-label="Пройдено ${n} из ${total}"><div style="width:${percent(n,total)}%"></div></div>`}
+function home(){
+ const next=firstIncomplete();
+ return `<section class="hero"><div><span class="eyebrow">8 класс · 2-я четверть</span><h1>Подготовься к СОЧ.<br>Тема за темой.</h1><p>Разберись с нуля или освежи знания. Теория, формулы, подробные решения и практика по школьному КТП.</p><button class="primary" data-route="${next.id}">${completed.size?'Продолжить обучение':'Начать обучение'}</button></div><div class="hero-art" aria-hidden="true"><div class="hero-sheet"><b>СОЧ</b><span>x² − 5x + 6 = 0</span><span>sin² α + cos² α = 1</span><span>Q = ΔU + A</span></div></div></section>
+ <div class="stats"><div class="stat"><b>3</b><span>предмета</span></div><div class="stat"><b>${lessons.length}</b><span>учебных блока</span></div><div class="stat"><b>${completed.size}/${lessons.length}</b><span>пройдено</span></div></div>
+ <div class="section-head"><h2>Выбери предмет</h2><p>Открывай темы в удобном порядке</p></div>
+ <div class="cards">${subjects.map(s=>`<button class="subject-card" ${styling(s)} data-route="${s.id}"><span class="subject-symbol">${s.icon}</span><h3>${s.name}</h3><p>${s.description}</p>${progressBar(doneCount(s.id),inSubject(s.id).length)}<small><span>${inSubject(s.id).length} уроков</span><b>${doneCount(s.id)} пройдено</b></small></button>`).join('')}</div>
+ <div class="home-bottom"><section class="panel"><h2>Как заниматься</h2><ol class="route-list"><li><span class="dot">1</span>Изучи идею и запиши формулы.</li><li><span class="dot">2</span>Разбери пример по шагам в тетради.</li><li><span class="dot">3</span>Реши задачи самостоятельно, затем открой ответы.</li><li><span class="dot">4</span>Проверь себя и отметь тему изученной.</li></ol></section><section class="panel"><h2>Перед контрольной</h2><p style="margin:10px 0 16px">Когда изучишь темы, проверь знания по всем предметам. Формулы можно повторить отдельно.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="secondary" data-route="review">Самопроверка</button><button class="secondary" data-route="formulas">Формулы</button></div></section></div>`;
+}
+function subjectPage(s){
+ const ll=inSubject(s.id),n=doneCount(s.id);
+ return `<div ${styling(s)}><div class="page-heading"><span class="subject-symbol">${s.icon}</span><div><h1>${s.name}</h1><p>${s.description}</p></div></div><div class="panel subject-intro"><div><strong>${n} из ${ll.length} тем изучено</strong><p>Уроки расположены от простого к сложному.</p></div><div>${progressBar(n,ll.length)}<button class="primary" data-route="${firstIncomplete(s.id).id}">${n?'Продолжить':'Начать'}</button></div></div><div class="lesson-list">${ll.map((l,i)=>`<button class="lesson-row" data-route="${l.id}"><span class="lesson-num">${String(i+1).padStart(2,'0')}</span><span><strong>${l.title}</strong><span class="desc">${l.goal}</span></span><span class="duration">~${l.time} мин</span><span class="state-dot ${completed.has(l.id)?'complete':''}">${completed.has(l.id)?'✓ Изучено':'Изучить'}</span></button>`).join('')}</div></div>`;
+}
+const formulaList=l=>`<div class="formula-list">${l.formulas.map(f=>`<div class="formula">${f}</div>`).join('')}</div>`;
+function quizMarkup(l){
+ const [question,opts,right,why]=l.quiz,chosen=answers[l.id],attempted=Number.isInteger(chosen);
+ return `<div class="question" data-question="${l.id}"><h3>${question}</h3><div class="quiz-options">${opts.map((o,i)=>`<button data-answer="${l.id}:${i}" class="${attempted?(i===right?'correct':i===chosen?'wrong':''):''}" aria-pressed="${chosen===i}"><span class="letter">${'ABC'[i]}</span>${o}</button>`).join('')}</div>${attempted?`<div class="result" role="status"><b>${chosen===right?'Верно!':'Пока неверно.'}</b> ${why}</div>`:''}</div>`;
+}
+function specialTable(l){
+ if(l.diagram==='trigtable')return `<div class="table-wrap"><table class="trig-table"><thead><tr><th>α</th><th>sin</th><th>cos</th><th>tg</th><th>ctg</th></tr></thead><tbody><tr><th>30°</th><td>1/2</td><td>√3/2</td><td>√3/3</td><td>√3</td></tr><tr><th>45°</th><td>√2/2</td><td>√2/2</td><td>1</td><td>1</td></tr><tr><th>60°</th><td>√3/2</td><td>1/2</td><td>√3</td><td>√3/3</td></tr></tbody></table></div>`;
+ return '';
+}
+function lessonPage(l){
+ const s=subj(l.subject),ll=inSubject(s.id),i=ll.indexOf(l),done=completed.has(l.id);
+ const drawing=['triangle','height','circle','ladder','energy','heatflow','engine','eff','charges','chargecon','coulomb','field','capacitor','disc'].includes(l.diagram);
+ return `<article ${styling(s)}><div class="lesson-top"><button class="ghost back" data-route="${s.id}">Все темы: ${s.name}</button><span class="tag">Урок ${i+1} из ${ll.length}</span><span class="duration">~${l.time} мин</span></div><header class="lesson-header"><h1>${l.title}</h1><p>${l.goal}</p></header>
+ <div class="lesson-controls"><div class="toggle" role="group" aria-label="Режим изучения"><button data-mode="full" class="${mode==='full'?'active':''}">Объяснение с нуля</button><button data-mode="short" class="${mode==='short'?'active':''}">Быстрое повторение</button></div><button class="${done?'secondary':'primary'}" data-complete="${l.id}">${done?'✓ Изучено (отменить)':'Отметить изученным'}</button></div>
+ <div class="lesson-content"><div class="content-stack">
+ ${mode==='full'?`<section class="panel theory" id="theory"><h2>Разбираемся в теме</h2>${l.theory.map(p=>`<p>${p}</p>`).join('')}${specialTable(l)}${drawing?`<div class="diagram"><canvas id="diagram" width="680" height="280" role="img" aria-label="${diagramAlt(l.diagram)}"></canvas></div>`:''}</section>`:''}
+ <section class="panel" id="algorithm"><h2>Алгоритм решения</h2><ol class="alg-steps">${l.steps.map(p=>`<li>${p}</li>`).join('')}</ol></section>
+ <section class="panel worked" id="example"><h2>Пример с решением</h2><div class="problem">${l.example[0]}</div><div class="solution">${l.example.slice(1).map(p=>`<p>${p}</p>`).join('')}</div></section>
+ <section class="panel practice" id="practice"><h2>Попробуй сам</h2><p>Реши в тетради, а затем раскрой решение для проверки.</p>${l.practice.map(([q,a],j)=>`<details><summary><span class="level">${j===0?'Базовый уровень':'Уровень СОЧ'}</span>${q}</summary><p><b>Решение:</b> ${a}</p></details>`).join('')}</section>
+ <section class="panel" id="quiz"><h2>Быстрая самопроверка</h2>${quizMarkup(l)}</section>
+ <div class="lesson-footer">${i>0?`<button class="secondary" data-route="${ll[i-1].id}">Предыдущий урок</button>`:`<button class="secondary" data-route="${s.id}">К списку тем</button>`}<button class="primary" data-next="${l.id}">${done?'Далее':'Изучено, дальше'}</button></div>
+ </div><aside class="side-stack"><section class="panel" id="formulas"><h3>Главные формулы</h3>${formulaList(l)}${mode==='short'?specialTable(l):''}</section><section class="panel mistake"><h3>Не попадись на ошибке</h3><p>${l.error}</p></section><section class="panel lesson-map"><h3>В этом уроке</h3>${mode==='full'?'<a href="#theory" data-scroll="theory">Объяснение</a>':''}<a href="#algorithm" data-scroll="algorithm">Алгоритм</a><a href="#example" data-scroll="example">Пример</a><a href="#practice" data-scroll="practice">Практика</a><a href="#quiz" data-scroll="quiz">Самопроверка</a><hr style="border:0;border-top:1px solid var(--line);margin:12px 0"><div class="source-label">${l.reference}</div></section></aside></div>
+ <div class="source-label" style="margin-top:18px">Основание: ${l.reference}. Примеры составлены для тренировки.</div></article>`;
+}
+function tabBar(){return `<div class="tabs" role="group" aria-label="Предмет">${[{id:'all',name:'Все предметы'},...subjects].map(s=>`<button data-filter="${s.id}" class="${filter===s.id?'active':''}">${s.name}</button>`).join('')}</div>`}
+const filtered=()=>filter==='all'?lessons:inSubject(filter);
+function formulasPage(){return `<div class="page-heading"><div><h1>Шпаргалка по СОЧ</h1><p>Все главные формулы, сгруппированные по темам.</p></div></div>${tabBar()}<div class="section-head"><p>${filtered().length} тем</p><button class="secondary" data-print>Распечатать</button></div><div class="formula-grid">${filtered().map(l=>`<section class="panel" ${styling(subj(l.subject))}><h3>${l.title}</h3>${formulaList(l)}<a href="#${l.id}" class="text-link">Открыть урок</a></section>`).join('')}</div>`}
+function reviewPage(){
+ const ll=filtered(),answered=ll.filter(l=>Number.isInteger(answers[l.id])).length,correct=ll.filter(l=>answers[l.id]===l.quiz[2]).length;
+ return `<div class="page-heading"><div><h1>Самопроверка</h1><p>По одному ключевому вопросу на каждую тему. Это тренировка, не оценка СОЧ.</p></div></div>${tabBar()}<section class="panel subject-intro"><div><strong id="review-score">Верно: ${correct} из ${ll.length} · отвечено: ${answered}</strong><p>Можно менять ответы и возвращаться к урокам.</p></div><button class="secondary" data-reset-review>Сбросить ответы</button></section>
+ ${ll.map((l,i)=>`<section class="panel review-card" ${styling(subj(l.subject))}><div class="section-head"><span class="tag">${subj(l.subject).name} · ${i+1}</span><a href="#${l.id}" class="text-link">Повторить тему</a></div>${quizMarkup(l)}</section>`).join('')}`;
+}
+function sourcesPage(){return `<div class="page-heading"><div><h1>Источники и охват</h1><p>Материал подготовлен на основе предоставленных файлов, не заимствован дословно.</p></div></div><div class="sources-list">
+<section class="panel"><h2>Алгебра · 8 тем</h2><ul><li>«КТП - Алгебра 8 класс.docx» — 2 четверть, уроки 25–48, цели 8.2.2.1–7 и 8.2.1.1–3.</li><li>«СОЧ за 2 четверть(1).docx» — виды квадратных уравнений, коэффициенты, число корней, составление уравнения по корням, решение, сокращение дробей.</li><li>Учебник алгебры отдельно не приложен: объяснения и тренировочные примеры составлены по указанным целям КТП и типам заданий.</li></ul></section>
+<section class="panel"><h2>Геометрия · 7 тем</h2><ul><li>«КТП_Геометрия_8 А класс 2026-27 уч.год(2).docx» — раздел 8.2А.</li><li>«Геометрия(1).pdf», Г. Н. Солтан, А. Е. Солтан, А. Ж. Жумадилова, 2018 — §14–20 (стр. 75–105), §29 (стр. 144–145).</li><li>«СОЧ ЗА 2 ЧЕТВЕРТЬ геометрия 8 класс(1).docx» — шесть типов задач, включая II и III четверти. III четверть дополнена по образцу СОЧ, поскольку §29 учебника рассматривает углы 0°–180°.</li></ul></section>
+<section class="panel"><h2>Физика · 9 тем</h2><ul><li>«КТП - Физика 8 класс(2).docx» — 2 четверть, уроки 14–22.</li><li>«347.pdf», Б. А. Кронгарт, Ш. Б. Насохова, «Физика», 8 класс, 2018 — §14–22 (стр. 60–105).</li><li>«СОЧ физика.webp» — предоставленная страница образца, задания 1–5: силы между зарядами, сохранение заряда, электризация, КПД и первый закон термодинамики.</li><li>Другие темы включены из полного КТП второй четверти, даже если на предоставленном фото их нет.</li></ul></section>
+<section class="panel"><h2>Оценивание</h2><p>Все задачи и вопросы на сайте — учебные аналоги; результаты самопроверки не переводятся автоматически в школьную оценку. Время на уроки приблизительное. Проверяй решение письменно, а не только ответ.</p></section></div>`}
+function render(keepScroll=false){
+ const hash=location.hash.slice(1)||'home',l=byId(hash),s=subj(hash);
+ const scroll=window.scrollY;updateProgress();
+ if(l){main.innerHTML=lessonPage(l);$('#crumb').textContent=subj(l.subject).name+' / Урок '+(inSubject(l.subject).indexOf(l)+1);setNav(l.subject)}
+ else if(s){main.innerHTML=subjectPage(s);$('#crumb').textContent=s.name;setNav(s.id)}
+ else if(hash==='formulas'){main.innerHTML=formulasPage();$('#crumb').textContent='Шпаргалка';setNav(hash)}
+ else if(hash==='review'){main.innerHTML=reviewPage();$('#crumb').textContent='Самопроверка';setNav(hash)}
+ else if(hash==='sources'){main.innerHTML=sourcesPage();$('#crumb').textContent='Источники';setNav(hash)}
+ else{main.innerHTML=home();$('#crumb').textContent='Обзор курса';setNav('home')}
+ if(l&&$('#diagram'))drawDiagram($('#diagram'),l.diagram);
+ if(!keepScroll)window.scrollTo(0,0);else window.scrollTo(0,scroll);
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button,[data-scroll]');
+ if(!b)return;
+ if(b.dataset.route){route(b.dataset.route);return}
+ if(b.dataset.scroll){e.preventDefault();document.getElementById(b.dataset.scroll)?.scrollIntoView({behavior:'smooth',block:'start'});return}
+ if(b.dataset.mode){mode=b.dataset.mode;save();render(true);return}
+ if(b.dataset.complete){const id=b.dataset.complete;completed.has(id)?completed.delete(id):completed.add(id);save();render(true);return}
+ if(b.dataset.next){const l=byId(b.dataset.next);completed.add(l.id);save();const ll=inSubject(l.subject);route(ll[ll.indexOf(l)+1]?.id||l.subject);return}
+ if(b.dataset.answer){const [id,idx]=b.dataset.answer.split(':');answers[id]=Number(idx);save();const box=b.closest('.question');box.outerHTML=quizMarkup(byId(id));const score=$('#review-score');if(score){const ll=filtered();score.textContent=`Верно: ${ll.filter(l=>answers[l.id]===l.quiz[2]).length} из ${ll.length} · отвечено: ${ll.filter(l=>Number.isInteger(answers[l.id])).length}`};return}
+ if(b.dataset.filter){filter=b.dataset.filter;render(true);return}
+ if(b.hasAttribute('data-print')){window.print();return}
+ if(b.hasAttribute('data-reset-review')){if(confirm('Сбросить ответы для выбранных тем?')){filtered().forEach(l=>delete answers[l.id]);save();render(true)}return}
+});
+function closeMenu(){sidebar.classList.remove('open');$('#menu').setAttribute('aria-expanded','false')}
+$('#menu').addEventListener('click',()=>{$('#menu').setAttribute('aria-expanded',String(sidebar.classList.toggle('open')))});
+document.addEventListener('click',e=>{if(sidebar.classList.contains('open')&&!sidebar.contains(e.target)&&!$('#menu').contains(e.target))closeMenu()});
+window.addEventListener('hashchange',()=>{closeMenu();render()});
+const dialog=$('#search-dialog'),input=$('#search-input'),results=$('#search-results');
+function search(q=''){const term=q.toLowerCase().trim();const ll=lessons.filter(l=>[l.title,l.goal,subj(l.subject).name,...l.formulas,...l.theory].join(' ').toLowerCase().includes(term));results.innerHTML=ll.length?ll.map(l=>`<button class="search-result" data-route="${l.id}"><b>${l.title}</b><small>${subj(l.subject).name} · ~${l.time} мин</small></button>`).join(''):'<p class="empty">Нет совпадений. Попробуй другое слово.</p>'}
+function openSearch(){input.value='';search();dialog.showModal();input.focus()}
+$('#search-trigger').addEventListener('click',openSearch);$('#search-close').addEventListener('click',()=>dialog.close());input.addEventListener('input',()=>search(input.value));
+results.addEventListener('click',e=>{if(e.target.closest('[data-route]'))dialog.close()});
+dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(!dialog.open)openSearch()}});
+function diagramAlt(d){return {triangle:'Прямоугольный треугольник ABC с подписями катетов и гипотенузы',height:'Высота CK делит гипотенузу AB на AK и KB',circle:'Единичная окружность и знаки синуса и косинуса по четвертям',ladder:'Лестница, стена и земля образуют прямоугольный треугольник',energy:'Полученная теплота распределяется на изменение внутренней энергии и работу',heatflow:'Теплота передаётся от горячего тела к холодному',engine:'Четыре такта ДВС: впуск, сжатие, рабочий ход, выпуск',eff:'Тепловой двигатель получает теплоту и отдаёт работу и остаточную теплоту',charges:'Одноимённые заряды отталкиваются, разноимённые притягиваются',chargecon:'Суммарный заряд сохраняется',coulomb:'Два точечных заряда на расстоянии r',field:'Линии электрического поля выходят из плюса и входят в минус',capacitor:'Две обкладки конденсатора с противоположными зарядами',disc:'Три случая дискриминанта на графиках парабол'}[d]||'Схема темы'}
+function drawDiagram(canvas,d){
+ const ctx=canvas.getContext('2d'),W=680,H=280,colors={ink:'#27324b',blue:'#6158d8',teal:'#087e83',orange:'#c96f30',muted:'#697287',red:'#c45051'};
+ ctx.clearRect(0,0,W,H);ctx.lineCap='round';ctx.lineJoin='round';const txt=(t,x,y,col=colors.ink,size=18,align='center',bold=false)=>{ctx.fillStyle=col;ctx.font=`${bold?'700':'500'} ${size}px system-ui`;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(t,x,y)};
+ const line=(x,y,x2,y2,col=colors.ink,width=3,dash=[])=>{ctx.beginPath();ctx.strokeStyle=col;ctx.lineWidth=width;ctx.setLineDash(dash);ctx.moveTo(x,y);ctx.lineTo(x2,y2);ctx.stroke();ctx.setLineDash([])};
+ const arrow=(x,y,x2,y2,col=colors.blue,width=3)=>{line(x,y,x2,y2,col,width);let a=Math.atan2(y2-y,x2-x);line(x2,y2,x2-13*Math.cos(a-.46),y2-13*Math.sin(a-.46),col,width);line(x2,y2,x2-13*Math.cos(a+.46),y2-13*Math.sin(a+.46),col,width)};
+ const circle=(x,y,r,fill,col=colors.ink)=>{ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle=fill;ctx.fill();ctx.strokeStyle=col;ctx.lineWidth=2;ctx.stroke()};
+ const box=(x,y,w,h,fill,stroke=fill)=>{ctx.beginPath();ctx.roundRect(x,y,w,h,12);ctx.fillStyle=fill;ctx.fill();ctx.strokeStyle=stroke;ctx.lineWidth=2;ctx.stroke()};
+ const poly=(pts,fill)=>{ctx.beginPath();pts.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();ctx.fillStyle=fill;ctx.fill();ctx.strokeStyle=colors.ink;ctx.lineWidth=3;ctx.stroke()};
+ const charge=(x,y,s,r=27)=>{circle(x,y,r,s==='+'?'#fbe2df':'#dfe6ff',s==='+'?colors.red:colors.blue);txt(s,x,y,s==='+'?colors.red:colors.blue,30,'center',true)};
+ if(d==='triangle'){
+ poly([[105,220],[530,220],[530,65]],'#e4f5f2');line(509,220,509,199,colors.teal);line(509,199,530,199,colors.teal);txt('A',84,234);txt('C',550,235);txt('B',550,55);txt('AC · прилежащий',320,246,colors.teal,20);txt('BC',576,141,colors.teal,22);txt('AB · гипотенуза',310,118,colors.teal,20);ctx.beginPath();ctx.arc(105,220,70,-.35,0);ctx.strokeStyle=colors.teal;ctx.stroke();txt('α',184,203,colors.teal,23);txt('Напротив A: BC',335,33,colors.ink,20);
+ }else if(d==='height'){
+ poly([[160,230],[520,230],[304,53.64]],'#e4f5f2');line(304,53.64,304,230,colors.blue,3,[7,5]);line(304,213,321,213,colors.blue);line(321,213,321,230,colors.blue);
+ // Both small squares indicate a right angle: the top mark follows the two legs.
+ line(292.6,67.6,306.6,79.0,colors.teal,2);line(306.6,79.0,318.0,65.0,colors.teal,2);
+ txt('A',142,240);txt('B',538,240);txt('C',304,30);txt('K',304,257);txt('p = AK',228,257,colors.teal,18);txt('q = KB',414,257,colors.teal,18);txt('h',323,145,colors.blue,20);txt('AB = p + q',506,32,colors.ink,19,'center',true);
+ }else if(d==='circle'){
+ const cx=340,cy=142,r=103;circle(cx,cy,r,'#ffffff','#99a5bb');arrow(190,cy,495,cy,colors.muted,2);arrow(cx,265,cx,16,colors.muted,2);
+ txt('x = cos α',550,142,colors.teal,18);txt('y = sin α',405,18,colors.teal,18);txt('I  (+,+)',401,88,colors.teal,19,'center',true);txt('II  (−,+)',275,88,colors.blue,19,'center',true);txt('III  (−,−)',268,198,colors.red,19,'center',true);txt('IV  (+,−)',405,198,colors.orange,19,'center',true);txt('90°',309,35,colors.muted,14);txt('180°',183,125,colors.muted,14);txt('270°',307,255,colors.muted,14);txt('0°',461,125,colors.muted,14);
+ }else if(d==='ladder'){
+ box(430,35,115,195,'#dbe4e9');line(65,230,610,230,colors.ink,3);poly([[320,230],[430,230],[430,39.47]],'#e8f5f3');line(320,230,430,39.47,colors.orange,6);line(410,230,410,210,colors.teal);line(410,210,430,210,colors.teal);txt('расстояние',375,258,colors.teal,18);txt('стена',490,133,colors.ink,21);txt('лестница',270,110,colors.orange,20);ctx.beginPath();ctx.arc(320,230,50,-Math.PI/3,0);ctx.strokeStyle=colors.teal;ctx.lineWidth=2;ctx.stroke();txt('60°',373,207,colors.teal,17);
+ }else if(d==='charges'){
+ charge(210,75,'+');charge(470,75,'+');arrow(177,75,104,75,colors.red);arrow(503,75,576,75,colors.red);txt('Отталкивание',340,75,colors.muted,20);
+ charge(210,200,'+');charge(470,200,'−');arrow(242,200,305,200,colors.teal);arrow(438,200,375,200,colors.teal);txt('Притяжение',340,245,colors.teal,20);
+ }else if(d==='chargecon'){
+ charge(100,140,'+',40);txt('+3q',100,207,colors.ink,21,'center',true);arrow(163,140,285,140,colors.teal);charge(392,95,'−',30);txt('−2q',392,143,colors.ink,20);charge(540,175,'+',48);txt('+5q',540,240,colors.ink,20);txt('+3q = −2q + 5q',340,30,colors.teal,23,'center',true);
+ }else if(d==='coulomb'){
+ charge(155,115,'+');charge(525,115,'−');arrow(185,115,285,115,colors.teal);arrow(495,115,395,115,colors.teal);line(155,160,155,232,colors.muted,2,[5,5]);line(525,160,525,232,colors.muted,2,[5,5]);line(155,217,525,217,colors.blue,2);txt('расстояние r',340,240,colors.blue,20);txt('q₁',155,59,colors.ink,19);txt('q₂',525,59,colors.ink,19);txt('F₁',260,86,colors.teal,19);txt('F₂',420,86,colors.teal,19);
+ }else if(d==='field'||d==='capacitor'){
+ box(145,35,32,210,'#fbd8d3',colors.red);box(503,35,32,210,'#dde1ff',colors.blue);
+ for(let y=63;y<=220;y+=38){txt('+',161,y,colors.red,23,'center',true);txt('−',519,y,colors.blue,23,'center',true);arrow(192,y,488,y,colors.teal,2)}
+ txt(d==='field'?'Однородное электрическое поле':'Диэлектрик между обкладками',340,17,colors.ink,20,'center',true);txt('E',340,260,colors.teal,20,'center',true);
+ }else if(d==='heatflow'){
+ box(60,80,180,115,'#ffddd0',colors.orange);box(440,80,180,115,'#dfe7ff',colors.blue);txt('Горячее',150,123,colors.orange,25,'center',true);txt('T₁',150,154,colors.orange,20);txt('Холоднее',530,123,colors.blue,25,'center',true);txt('T₂',530,154,colors.blue,20);arrow(250,140,425,140,colors.orange,6);txt('теплота Q',340,105,colors.orange,20);txt('T₁ > T₂',340,235,colors.ink,22,'center',true);
+ }else if(d==='energy'||d==='eff'){
+ const eff=d==='eff';box(30,93,185,100,'#ffe5d2',colors.orange);txt(eff?'Нагреватель':'Газ получает',122,124,colors.orange,19,'center',true);txt(eff?'Q₁':'Q',122,154,colors.orange,25,'center',true);
+ box(270,93,140,100,'#eceafa',colors.blue);txt(eff?'Двигатель':'Газ',340,144,colors.blue,21,'center',true);arrow(220,143,265,143,colors.orange,4);
+ box(474,30,178,85,'#e4f5ed',colors.teal);txt(eff?'Полезная':'Работа газа',563,59,colors.teal,18,'center',true);txt('A',563,89,colors.teal,23,'center',true);arrow(415,120,468,80,colors.teal,4);
+ box(474,175,178,85,'#e2e7fc',colors.blue);txt(eff?'Холодильник':'Изменение U',563,204,colors.blue,18,'center',true);txt(eff?'Q₂':'ΔU',563,234,colors.blue,23,'center',true);arrow(415,166,468,214,colors.blue,4);
+ }else if(d==='engine'){
+ ['Впуск','Сжатие','Рабочий ход','Выпуск'].forEach((label,i)=>{
+ const x=40+i*167;box(x,45,105,145,'#e6edf2','#8091a8');let y=i===1||i===3?85:133;box(x+12,y,81,23,'#a8b7ce','#697f99');line(x+52,y+23,x+52,198,colors.muted,6);circle(x+52,204,13,'#e2e7f0',colors.muted);
+ if(i===0){arrow(x+20,16,x+20,60,colors.teal);arrow(x+118,80,x+118,150,colors.blue)}if(i===1){arrow(x+120,152,x+120,82,colors.blue)}if(i===2){txt('✳',x+52,75,colors.orange,34);arrow(x+118,80,x+118,150,colors.orange)}if(i===3){arrow(x+85,60,x+85,16,colors.orange);arrow(x+118,152,x+118,82,colors.blue)}txt(label,x+52,249,colors.ink,17,'center',true);
+ });
+ }else if(d==='disc'){
+ ['D > 0','D = 0','D < 0'].forEach((label,i)=>{let x=112+i*227;arrow(x-90,175,x+90,175,colors.muted,2);line(x,40,x,235,colors.muted,2);ctx.strokeStyle=colors.blue;ctx.lineWidth=3;ctx.beginPath();for(let t=-75;t<=75;t++){let y=175+(i===0?41:i===1?0:-42)-.023*t*t; if(t===-75)ctx.moveTo(x+t,y);else ctx.lineTo(x+t,y)}ctx.stroke();if(i===0){circle(x-42,175,5,colors.teal,colors.teal);circle(x+42,175,5,colors.teal,colors.teal)}if(i===1)circle(x,175,5,colors.teal,colors.teal);txt(label,x,259,colors.ink,21,'center',true)});
+ }
+}
+render();
+
+</script></body></html>
